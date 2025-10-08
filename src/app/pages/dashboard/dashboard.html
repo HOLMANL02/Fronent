@@ -1,0 +1,32 @@
+<div class="app-shell">
+  <aside class="sidebar" [class.collapsed]="!menuOpen">
+    <div class="brand">
+      <img src="/img/login-photo.jpg" alt="logo" class="brand-img"/>
+      <h1>RUTAS LOGISTICAS</h1>
+    </div>
+
+    <button class="menu-btn" (click)="toggleMenu()" aria-label="Toggle menu">☰</button>
+
+    <ul class="nav-list" *ngIf="menuOpen">
+      <li><a routerLink="inicio">Inicio</a></li>
+      <li><a routerLink="vehiculos">Vehículos</a></li>
+      <li><a routerLink="conductores">Conductores</a></li>
+      <li><a routerLink="pedidos">Pedidos</a></li>
+      <li><a routerLink="rutas">Rutas</a></li>
+      <li><a routerLink="reportes">Reportes</a></li>
+    </ul>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="search-placeholder"></div>
+      <div style="display:flex; align-items:center; gap:12px">
+        <div class="profile">👤</div>
+      </div>
+    </header>
+
+    <section class="panel">
+      <router-outlet></router-outlet>
+    </section>
+  </div>
+</div>
