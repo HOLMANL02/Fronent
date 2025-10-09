@@ -27,7 +27,7 @@ export interface AddressCreate {
 
 @Injectable({ providedIn: 'root' })
 export class AddressesService {
-  private apiUrl = 'http://localhost:8000';
+  private apiUrl = 'http://localhost:8000/api/v1'
 
   constructor(private http: HttpClient) {}
 

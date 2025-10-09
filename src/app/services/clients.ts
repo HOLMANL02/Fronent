@@ -25,7 +25,7 @@ export interface ClientCreate {
 
 @Injectable({ providedIn: 'root' })
 export class ClientsService {
-  private apiUrl = 'http://localhost:8000';
+ private apiUrl = 'http://localhost:8000/api/v1';
 
   constructor(private http: HttpClient) {}
 

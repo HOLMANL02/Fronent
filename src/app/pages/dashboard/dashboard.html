@@ -1,7 +1,7 @@
 <div class="app-shell">
   <aside class="sidebar" [class.collapsed]="!menuOpen">
     <div class="brand">
-      <img src="/img/login-photo.jpg" alt="logo" class="brand-img"/>
+      <img src="/img/logo.jpg" alt="logo" class="brand-img"/>
       <h1>RUTAS LOGISTICAS</h1>
     </div>
 
@@ -21,15 +21,16 @@
 
   <div class="main">
     <header class="topbar">
-      <div class="search-placeholder"></div>
-      <div class="topbar-userbox">
-        <div class="topbar-userinfo">
-          <div class="profile">👤</div>
-          <div class="topbar-username" *ngIf="username">{{ username }}</div>
-        </div>
-        <button type="button" (click)="logout()" class="topbar-logout">Salir</button>
+  <div class="topbar-right">
+    <div class="topbar-userbox">
+      <div class="topbar-userinfo">
+        <div class="profile">👤</div>
+        <div class="topbar-username" *ngIf="username">{{ username }}</div>
       </div>
-    </header>
+      <button type="button" (click)="logout()" class="topbar-logout">Salir</button>
+    </div>
+  </div>
+</header>
 
     <section class="panel">
       <router-outlet></router-outlet>
