@@ -8,11 +8,11 @@ export class AuthService {
 
   constructor(private http: HttpClient) {}
 
-  login(data: any): Observable<any> {
-    return this.http.post(`${this.apiUrl}/login`, data);
+  login(data: { username: string; password: string }): Observable<any> {
+    return this.http.post(`${this.apiUrl}/userses/login`, data);
   }
 
-  register(data: any): Observable<any> {
-    return this.http.post(`${this.apiUrl}/register`, data);
+  register(data: { username: string; password: string }): Observable<any> {
+    return this.http.post(`${this.apiUrl}/userses`, data);
   }
 }

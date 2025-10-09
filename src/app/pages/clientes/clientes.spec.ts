@@ -1,15 +1,15 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { PedidosComponent } from './pedidos';
+import { ClientesComponent } from './clientes';
 
-describe('PedidosComponent', () => {
-  let component: PedidosComponent;
-  let fixture: ComponentFixture<PedidosComponent>;
+describe('ClientesComponent', () => {
+  let component: ClientesComponent;
+  let fixture: ComponentFixture<ClientesComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [PedidosComponent]
+      imports: [ClientesComponent]
     }).compileComponents();
-    fixture = TestBed.createComponent(PedidosComponent);
+    fixture = TestBed.createComponent(ClientesComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });
@@ -18,3 +18,5 @@ describe('PedidosComponent', () => {
     expect(component).toBeTruthy();
   });
 });
+
+

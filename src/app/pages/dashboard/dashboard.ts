@@ -11,9 +11,25 @@ import { CommonModule } from '@angular/common';
 })
 export class DashboardComponent {
   menuOpen = true;
+  username: string | null = null;
 
   toggleMenu() {
     this.menuOpen = !this.menuOpen;
+  }
+
+  ngOnInit() {
+    try {
+      this.username = localStorage.getItem('username');
+    } catch {
+      this.username = null;
+    }
+  }
+
+  logout() {
+    try {
+      localStorage.removeItem('username');
+    } catch {}
+    location.assign('/login');
   }
 }
 

@@ -11,8 +11,8 @@ export const routes: Routes = [
       { path: 'inicio', loadComponent: () => import('./pages/dashboard/inicio').then(m => m.InicioComponent) },
       { path: 'vehiculos', loadComponent: () => import('./pages/vehiculos/vehiculos').then(m => m.VehiculosComponent) },
       { path: 'conductores', loadComponent: () => import('./pages/conductores/conductores').then(m => m.ConductoresComponent) },
-      { path: 'pedidos', loadComponent: () => import('./pages/pedidos/pedidos').then(m => m.PedidosComponent) },
-      { path: 'rutas', loadComponent: () => import('./pages/rutas/rutas').then(m => m.RutasComponent) },
+      { path: 'direcciones', loadComponent: () => import('./pages/direcciones/direcciones').then(m => m.DireccionesComponent) },
+      { path: 'clientes', loadComponent: () => import('./pages/clientes/clientes').then(m => m.ClientesComponent) },
       { path: 'reportes', loadComponent: () => import('./pages/reportes/reportes').then(m => m.ReportesComponent) }
     ]
   }

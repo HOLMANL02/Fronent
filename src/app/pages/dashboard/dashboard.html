@@ -9,11 +9,11 @@
 
 <ul class="nav-list" *ngIf="menuOpen">
   <li><a routerLink="inicio" routerLinkActive="active"><i class="fas fa-home"></i> Inicio</a></li>
+  <li><a routerLink="clientes" routerLinkActive="active"><i class="fas fa-users"></i> Clientes</a></li>
   <li><a routerLink="vehiculos" routerLinkActive="active"><i class="fas fa-truck"></i> Vehículos</a></li>
   <li><a routerLink="conductores" routerLinkActive="active"><i class="fas fa-id-card"></i> Conductores</a></li>
-  <li><a routerLink="pedidos" routerLinkActive="active"><i class="fas fa-box"></i> Pedidos</a></li>
-  <li><a routerLink="rutas" routerLinkActive="active"><i class="fas fa-route"></i> Rutas</a></li>
-  <li><a routerLink="reportes" routerLinkActive="active"><i class="fas fa-chart-bar"></i> Reportes</a></li>
+  <li><a routerLink="direcciones" routerLinkActive="active"><i class="fas fa-map-marker-alt"></i> Direcciones</a></li>
+    <li><a routerLink="reportes" routerLinkActive="active"><i class="fas fa-chart-bar"></i> Reportes</a></li>
 </ul>
 
 
@@ -22,8 +22,12 @@
   <div class="main">
     <header class="topbar">
       <div class="search-placeholder"></div>
-      <div style="display:flex; align-items:center; gap:12px">
-        <div class="profile">👤</div>
+      <div class="topbar-userbox">
+        <div class="topbar-userinfo">
+          <div class="profile">👤</div>
+          <div class="topbar-username" *ngIf="username">{{ username }}</div>
+        </div>
+        <button type="button" (click)="logout()" class="topbar-logout">Salir</button>
       </div>
     </header>
 

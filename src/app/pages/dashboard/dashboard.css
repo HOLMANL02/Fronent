@@ -103,6 +103,29 @@
   justify-content: center;
 }
 
+.topbar-userbox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-direction: row;
+}
+
+.topbar-username {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.topbar-logout {
+  font-size: 12px;
+}
+
+.topbar-userinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
 /* removed .btn-fix (re-render button) */
 
 .panel {
